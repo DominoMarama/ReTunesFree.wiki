@@ -2,6 +2,6 @@
 
 ## Select a module
 
-[![For Four](images/ForFour.jpg)](For-Four.md)
+[![For Four](images/ForFour.jpg)](For-Four)
 
 ![Domino Designs](images/DominoDesigns.svg)
