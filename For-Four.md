@@ -2,7 +2,7 @@
 
 This ReTunes module for [VCV Rack](https://vcvrack.com) separates a clock input into 4 beat outputs (1234). It also features two digital pattern gates (AB)and three adjustable clocks (XYZ).
 
-![](images/ClockedForFour.jpg)
+![Connecting For Four to a clock](images/ClockedForFour.jpg)
 
 ## Using For Four Patterns
 
@@ -36,15 +36,21 @@ When reset each counter will output a trigger for the next clock signal received
 
 X defaults to 8, Y to 16 and Z to 32.
 
+## Control Inputs
+
+Dragging a cable from a CV source will show the inputs in place of the knobs.
+
+![Control Inputs](images/StealthInputs.gif)
+
 ## Abusing For Four
 
 Feeding "For Four" something other than a clock may make it misbehave in useful ways.
 
 #### With low frequency sine wave
-![](images/LFOForFour.jpg)
+![Using LFO as clock](images/LFOForFour.jpg)
 
 #### With audio frequency saw wave
-![](images/VCOForFour.jpg)
+![Using VCO as clock](images/VCOForFour.jpg)
 
 ## Getting support
 
